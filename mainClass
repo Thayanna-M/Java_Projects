@@ -1,0 +1,8 @@
+punlic Calss main()
+{
+public static vaoid main String void main(String arg[])
+{
+System.out.println("Hello Java..!")
+}
+}
+
